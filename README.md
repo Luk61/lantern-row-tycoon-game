@@ -1,6 +1,8 @@
 # Lantern Row — a riverside night-market tycoon
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/best-tycoon-game-20261203-0400)
+[![make.fun bounty](https://make.fun/badge/best-tycoon-game-20261203-0400.svg)](https://make.fun/bounty/best-tycoon-game-20261203-0400)
+[![rank](https://make.fun/badge/best-tycoon-game-20261203-0400/Luk61/lantern-row-tycoon-game/rank.svg)](https://make.fun/bounty/best-tycoon-game-20261203-0400)
+[![reward](https://make.fun/badge/best-tycoon-game-20261203-0400/Luk61/lantern-row-tycoon-game/reward.svg)](https://make.fun/bounty/best-tycoon-game-20261203-0400)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Entry for the make.fun bounty [“Make the best tycoon game”](https://make.fun/bounty/best-tycoon-game-20261203-0400)
